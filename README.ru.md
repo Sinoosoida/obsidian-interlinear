@@ -1,3 +1,7 @@
+> **Неофициальная сборка с фильтром кириллицы** · [Скачать и установить](https://github.com/Sinoosoida/obsidian-interlinear/releases/latest)
+>
+> В разделе Display выберите русский или украинский язык и включите **Skip Cyrillic blocks**. Для перевода с русского на украинский или обратно отключите фильтр. [Предложение автору плагина](https://github.com/linyp/obsidian-interlinear/pull/6).
+
 <h1 align="center">Interlinear</h1>
 
 <p align="center">

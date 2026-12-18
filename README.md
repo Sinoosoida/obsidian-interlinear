@@ -1,3 +1,9 @@
+> **Unofficial fork with an optional Cyrillic filter** · [Скачать сборку и инструкция на русском](https://github.com/Sinoosoida/obsidian-interlinear/releases/latest)
+>
+> Download `interlinear.zip` from [Releases](https://github.com/Sinoosoida/obsidian-interlinear/releases/latest) and extract the `interlinear` folder into your vault’s `.obsidian/plugins/`. Enable Interlinear, choose Russian or Ukrainian as the target and turn on **Skip Cyrillic blocks** under Display. Configure a translation provider on each device.
+>
+> This fork uses the same plugin ID as [upstream](https://github.com/linyp/obsidian-interlinear). Back up existing files before replacing the plugin. Community plugin updates can overwrite this build. [Upstream pull request #6](https://github.com/linyp/obsidian-interlinear/pull/6).
+
 <h1 align="center">Interlinear</h1>
 
 <p align="center">
@@ -11,7 +17,7 @@
   <a href="https://github.com/linyp/obsidian-interlinear/blob/main/README.ja.md">日本語</a> ·
   <a href="https://github.com/linyp/obsidian-interlinear/blob/main/README.ko.md">한국어</a> ·
   <a href="https://github.com/linyp/obsidian-interlinear/blob/main/README.vi.md">Tiếng Việt</a> ·
-  <a href="https://github.com/linyp/obsidian-interlinear/blob/main/README.ru.md">Русский</a> ·
+  <a href="https://github.com/Sinoosoida/obsidian-interlinear/blob/main/README.ru.md">Русский</a> ·
   <a href="https://github.com/linyp/obsidian-interlinear/blob/main/README.pt-BR.md">Português (Brasil)</a> ·
   <a href="https://github.com/linyp/obsidian-interlinear/blob/main/README.es.md">Español</a>
 </p>
